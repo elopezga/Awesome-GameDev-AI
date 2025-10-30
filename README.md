@@ -10,6 +10,7 @@
 - [Stable Projectorz](https://stableprojectorz.com/)
 - [Sparc3D](https://sparc3d.org/)
 - [Rodin AI](https://hyper3d.ai/rodin)
+- [3D AI Studio](https://3daistudio.com)
 
 ## Animation
 - [Cascadeur](https://cascadeur.com/)
