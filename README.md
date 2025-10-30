@@ -16,6 +16,7 @@
 
 ## Audio
 - [Eleven Labs](https://elevenlabs.io/)
+- [Adobe Firefly](https://firefly.adobe.com) - Sfx
 
 ## Programming
 - [BNMAD-METHOD](https://github.com/bmadcode/BMAD-METHOD) - full product workflow from biz analyist, product manager, architect, developer
