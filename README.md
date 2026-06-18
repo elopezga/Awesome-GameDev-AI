@@ -22,6 +22,7 @@
 ## Programming
 - [BNMAD-METHOD](https://github.com/bmadcode/BMAD-METHOD) - full product workflow from biz analyist, product manager, architect, developer
 - [Unity MCP](https://mcpcursor.com/server/unity) - Provide Unity context to LLM & ai coding assistants for better results
+- [Roblox GUI Maker](https://robloxguimaker.dev/) - AI-assisted Roblox Studio GUI planner for ScreenGui layouts and Lua starter code
 
 ## Assistants
 - [Coplay](https://www.coplay.dev/) - Built-in Unity ai assistant
