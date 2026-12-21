@@ -10,6 +10,7 @@
 - [Stable Projectorz](https://stableprojectorz.com/)
 - [Sparc3D](https://sparc3d.org/)
 - [Rodin AI](https://hyper3d.ai/rodin)
+- [Seele AI](https://www.seeles.ai/3d-generator)
 - [3D AI Studio](https://3daistudio.com)
 
 ## Animation
